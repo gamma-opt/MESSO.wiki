@@ -31,3 +31,21 @@ Furthermore, **pumped-storage hydroelectricity** is currently implemented very i
 ## Rolling
 
 The parameter [`roll_forward`](https://spine-project.github.io/SpineOpt.jl/latest/concept_reference/Parameters/#roll_forward) (see `model_parameters.xlsx`) controls how much the optimization window rolls forward in a rolling horizon optimization. It might be interesting to compare different rolling durations and their errors (with respect to the full model duration) to reduce the required time for optimization.
+
+## Using different solvers
+
+The `Run SpineOpt` tool can be edited to use e.g. different solvers. The following example shows how to use [Gurobi](https://www.gurobi.com/). Other solvers follow a similar form.
+```
+using SpineOpt
+using Gurobi
+using JuMP
+
+run_spineopt(
+    ARGS...,
+    mip_solver=optimizer_with_attributes(
+        Gurobi.Optimizer
+        ),
+    lp_solver=optimizer_with_attributes(Gurobi.Optimizer)
+)
+```
+
