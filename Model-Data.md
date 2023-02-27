@@ -27,7 +27,7 @@ _Note:_ also contains separate sheets for hydro reservoirs and carbon tax.
 
 **Main source**: [EconStor](https://www.econstor.eu/bitstream/10419/80348/1/757528015.pdf), [JRC ETRI 2014](https://publications.jrc.ec.europa.eu/repository/handle/JRC92496), [Danish Energy Agency](https://ens.dk/en/our-services/projections-and-models/technology-data).\
 **Additional sources**: [Aalto University](https://acris.aalto.fi/ws/portalfiles/portal/42817962/Kan_The_Cost.1_s2.0_S0360544220301225_main.pdf) (additional data),
-[IPCC](https://www.ipcc-nggip.iges.or.jp/EFDB/find_ef.php?reset=) for emission factors,
+[IPCC 2006 default](https://www.ipcc-nggip.iges.or.jp/EFDB/find_ef.php?reset=) for emission factors,
 [Lappeenranta University](https://lutpub.lut.fi/bitstream/handle/10024/39685/isbn9789522145888.pdf;jsessionid=48E53C895029A442001B7F380BCC51BB?sequence=1) (peat), 
 [EASAC](https://easac.eu/fileadmin/PDF_s/reports_statements/Study.pdf) (oil shale).
 
