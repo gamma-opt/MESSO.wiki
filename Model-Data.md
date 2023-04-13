@@ -19,7 +19,8 @@ _Note:_ It is currently not possible to implement renewable energy targets as a 
 **Additional sources**:
 - Adjustments for Sweden [1](https://www.scb.se/contentassets/6f9dcff961bf4b2981ea8b4058ad711f/en0105_2020a01_sm_en11sm2101.pdf) and [2](https://iea-pvps.org/wp-content/uploads/2020/01/NSR_Sweden_2018.pdf) (solar PV).
 - Pumped-storage hydro (PSP) in Norway: [1](https://mdpi-res.com/d_attachment/energies/energies-13-04918/article_deploy/energies-13-04918-v2.pdf?version=1601001709) and [2](https://www.hydropower.org/country-profiles/norway).
-- PSP in Lithuania (and the entire Baltic): [1](https://ignitisgamyba.lt/en/our-activities/electricity-generation/kruonis-pumped-storage-hydroelectric-plant-the-kpshp/4188) and [2](https://tyndp.entsoe.eu/tyndp2018/projects/storage_projects/1009).
+- PSP in Lithuania (represents the entire Baltic): [1](https://ignitisgamyba.lt/en/our-activities/electricity-generation/kruonis-pumped-storage-hydroelectric-plant-the-kpshp/4188) and [2](https://tyndp.entsoe.eu/tyndp2018/projects/storage_projects/1009).
+- Thermal generator flexibility: [IRENA report 2019](https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2019/Sep/IRENA_Flexibility_in_CPPs_2019.pdf?la=en&hash=AF60106EA083E492638D8FA9ADF7FD099259F5A1) (Table 1).
 
 ## Generation Technologies
 `\gen_technology.xlsx`: a variety of data on the different generation technologies, including costs, efficiency, emissions, etc.\
