@@ -26,7 +26,7 @@ _Note:_ It is currently not possible to implement renewable energy targets as a 
 `\gen_technology.xlsx`: a variety of data on the different generation technologies, including costs, efficiency, emissions, etc.\
 _Note:_ also contains separate sheets for hydro reservoirs and carbon tax.
 
-**Main source**: [EconStor](https://www.econstor.eu/bitstream/10419/80348/1/757528015.pdf), [JRC ETRI 2014](https://publications.jrc.ec.europa.eu/repository/handle/JRC92496), [Danish Energy Agency](https://ens.dk/en/our-services/projections-and-models/technology-data).\
+**Main source**: [Schröder, 2013](https://www.diw.de/de/diw_01.c.457880.de/publikationen/data_documentation/2013_0068/current_and_prospective_costs_of_electricity_generation_until_2050.html), [JRC ETRI 2014](https://publications.jrc.ec.europa.eu/repository/handle/JRC92496), [Danish Energy Agency](https://ens.dk/en/our-services/projections-and-models/technology-data).\
 **Additional sources**: [Aalto University](https://acris.aalto.fi/ws/portalfiles/portal/42817962/Kan_The_Cost.1_s2.0_S0360544220301225_main.pdf) (additional data),
 [IPCC 2006 default](https://www.ipcc-nggip.iges.or.jp/EFDB/find_ef.php?reset=) for emission factors,
 [Lappeenranta University](https://lutpub.lut.fi/bitstream/handle/10024/39685/isbn9789522145888.pdf;jsessionid=48E53C895029A442001B7F380BCC51BB?sequence=1) (peat), 
